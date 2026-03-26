@@ -1,4 +1,4 @@
-# DESAFÍO DE ÁMBITOS - Documentación Simplificada
+# DESAFÍO DE ÁMBITOS 
 
 ## Archivos
 - `ws_compiler` - Ejecutable
@@ -18,4 +18,3 @@
 3. ✅ Prueba de Fuego (3 niveles)
 
 ---
-**Versión mínima y funcional**

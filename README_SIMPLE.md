@@ -32,5 +32,3 @@ make                    # Compilar
 - `REPORTE_SIMPLE.md` - Documentación
 
 ---
-
-**Versión Simple**
